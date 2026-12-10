@@ -1,0 +1,81 @@
+{
+  "train_rows": 38477,
+  "holdout_rows": 9523,
+  "scores": [
+    {
+      "model": "Equipment median per mile",
+      "mae": 229.09657316845033,
+      "mape": 10.487418950668491,
+      "rmse": 670.6599545300177
+    },
+    {
+      "model": "LightGBM USD, with market",
+      "mae": 120.35822646992344,
+      "mape": 5.2080566164621045,
+      "rmse": 637.9645656793699
+    },
+    {
+      "model": "LightGBM USD, without market",
+      "mae": 119.65470562506536,
+      "mape": 5.250342351983424,
+      "rmse": 636.2683680278486
+    },
+    {
+      "model": "LightGBM USD per mile, with market",
+      "mae": 120.02037285114288,
+      "mape": 5.091910561916597,
+      "rmse": 636.9400778411838
+    },
+    {
+      "model": "LightGBM USD per mile, without market",
+      "mae": 120.25091950309117,
+      "mape": 5.151479170783372,
+      "rmse": 637.1531588026572
+    }
+  ],
+  "validation_model": "LightGBM USD, without market",
+  "december_model": "LightGBM USD, without market",
+  "data": {
+    "labeled_rows": 48000,
+    "validation_rows": 12000,
+    "labeled_quality": {
+      "missing_weight": 300,
+      "nonpositive_weight": 292,
+      "missing_market_index": 374
+    },
+    "validation_quality": {
+      "missing_weight": 165,
+      "nonpositive_weight": 145,
+      "missing_market_index": 249
+    },
+    "cities": 64,
+    "lanes": 4014,
+    "unseen_cities": 8,
+    "validation_rows_with_unseen_city": 1447,
+    "distance_correlation": 0.908519151830078,
+    "market_index_correlation": 0.03416509829557761,
+    "quote_signal_correlation": -0.0398579782378812,
+    "median_rate": 2030.76,
+    "p99_rate": 5972.834000000003,
+    "max_rate": 25533.0,
+    "rates_over_10000": 103,
+    "max_rate_per_mile": 14.125293930727675,
+    "january_median_per_mile": 2.0291576557165607,
+    "june_median_per_mile": 2.2478847651180898,
+    "october_median_per_mile": 2.1638275204665245,
+    "sunday_median_per_mile": 2.1273643164085554,
+    "thursday_median_per_mile": 2.170587440081931,
+    "chart_lane_rows": 32
+  },
+  "december": {
+    "min_rate": 796.77,
+    "min_date": "2025-12-29",
+    "max_rate": 831.99,
+    "max_date": "2025-12-04",
+    "largest_daily_change": 11.370000000000005,
+    "weekday_mean": 813.7282608695652,
+    "weekend_mean": 807.4875,
+    "christmas_rate": 810.68,
+    "previous_thursday_rate": 818.46
+  }
+}
